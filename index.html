@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>U & F IDEAS LLC</title>
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            margin: 0;
+            padding: 0;
+            color: #222;
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        h1, h2, h3 {
+            font-family: "Times New Roman", serif;
+        }
+
+        h1 {
+            font-size: 56px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 40px;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h3 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            background: #f5f5f5;
+            padding-top: 120px;
+            padding-bottom: 100px;
+        }
+
+        .hero img {
+            margin-top: 40px;
+            width: 35%;
+            border-radius: 10px;
+        }
+
+        .about {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .about img {
+            width: 45%;
+            border-radius: 10px;
+        }
+
+        .services, .advantages, .process {
+            background-color: #fafafa;
+        }
+
+        .services-grid, .advantages-grid, .process-grid {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .service, .advantage, .step {
+            flex: 1;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            width: 60%;
+            margin: 0 auto;
+        }
+
+        input, textarea {
+            margin-bottom: 15px;
+            padding: 12px;
+            font-size: 18px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-family: "Times New Roman", serif;
+        }
+
+        button {
+            background-color: #333;
+            color: white;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        button:hover {
+            background-color: #555;
+        }
+
+        .contacts {
+            background: #e6e6e6;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 100px 10%;
+        }
+
+        .contact-info {
+            width: 50%;
+        }
+
+        .contact-info p {
+            margin-bottom: 20px;
+        }
+
+        .contact-image {
+            width: 40%;
+            position: relative;
+        }
+
+        .contact-image img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .vertical-bars {
+            position: absolute;
+            right: -60px;
+            top: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            height: 100%;
+        }
+
+        .bar {
+            width: 6px;
+            height: 70px;
+            background: #333;
+            margin: 10px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            color: white;
+            font-size: 18px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>U & F IDEAS LLC</h1>
+        <p><strong>Business Support. Marketing Insight. Brand Brilliance.</strong></p>
+        <p>At U & F IDEAS LLC, we help businesses grow smarter — from operational strategy to brand communication. 
+           Our mission is to turn complex challenges into clear, measurable results through thoughtful marketing and consulting solutions.</p>
+        <img src="https://plus.unsplash.com/premium_photo-1701181947338-02e4c55514d6?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTV8fEJ1c2luZXNzJTIwU3VwcG9ydCUyMFNlcnZpY2VzJTJDJTIwTWFya2V0aW5nJTJDJTIwQnJhbmQlMjBjb25zdWx0aW5nfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" alt="Business Team">
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about">
+        <div class="about-text">
+            <h2>Who We Are</h2>
+            <p>U & F IDEAS LLC is a Phoenix-based consulting firm focused on helping small and mid-sized businesses reach their potential through efficient business support, innovative marketing strategies, and strong brand development. 
+            We understand that each company has a unique story — our goal is to make sure the world hears it.</p>
+            <p>From process optimization to long-term brand positioning, we offer expertise built on experience, creativity, and a data-driven approach. 
+            Our team combines analytical thinking with creative insight to design solutions that drive visibility, growth, and impact.</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1714974528767-cbe4f78363d0?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzh8fEJ1c2luZXNzJTIwU3VwcG9ydCUyMFNlcnZpY2VzJTJDJTIwTWFya2V0aW5nJTJDJTIwQnJhbmQlMjBjb25zdWx0aW5nfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" alt="Teamwork">
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services">
+        <h2>Our Expertise</h2>
+        <div class="services-grid">
+            <div class="service">
+                <h3>Business Support Services</h3>
+                <p>We streamline your operations through efficient workflows, documentation management, and administrative strategy. 
+                   Our team provides tailored solutions that improve productivity and reduce operational friction.</p>
+            </div>
+            <div class="service">
+                <h3>Marketing Solutions</h3>
+                <p>Our marketing experts craft data-driven campaigns that speak directly to your audience. 
+                   From digital ads to strategic positioning, we ensure your brand stays visible and competitive.</p>
+            </div>
+            <div class="service">
+                <h3>Brand Consulting</h3>
+                <p>We help companies define and refine their brand identity — aligning your visuals, voice, and values to create consistent and powerful market presence.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADVANTAGES -->
+    <section class="advantages">
+        <h2>Why Partner with Us</h2>
+        <div class="advantages-grid">
+            <div class="advantage">
+                <h3>Personalized Strategy</h3>
+                <p>We don’t believe in one-size-fits-all. Every business is unique, and our approach reflects that — customized solutions that fit your goals and budget.</p>
+            </div>
+            <div class="advantage">
+                <h3>Proven Expertise</h3>
+                <p>Our consultants bring real-world experience across multiple industries, ensuring every project benefits from tested, result-oriented methods.</p>
+            </div>
+            <div class="advantage">
+                <h3>Collaborative Process</h3>
+                <p>We work alongside you, combining your vision with our expertise to create strategies that deliver both immediate and sustainable success.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process">
+        <h2>How We Work</h2>
+        <div class="process-grid">
+            <div class="step">
+                <h3>Step 1: Discovery</h3>
+                <p>We start with an in-depth consultation to understand your business model, goals, and current challenges.</p>
+            </div>
+            <div class="step">
+                <h3>Step 2: Strategy Development</h3>
+                <p>Our team crafts a tailored plan integrating business support, marketing, and branding to meet your objectives.</p>
+            </div>
+            <div class="step">
+                <h3>Step 3: Execution & Growth</h3>
+                <p>We implement, monitor, and adjust — ensuring every initiative drives measurable and meaningful growth.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="contact-form">
+        <h2>Let's Connect</h2>
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="contacts">
+        <div class="contact-info">
+            <h2>Get in Touch</h2>
+            <p>We’d love to hear from you. Reach out by email — let’s explore how U & F IDEAS LLC can elevate your business to the next level. 
+               Every great partnership begins with a conversation.</p>
+            <p><strong>Email:</strong> info@ufideas.org<br>
+               <strong>Address:</strong> 4201 W Flower St, Phoenix AZ 85019</p>
+        </div>
+        <div class="contact-image">
+            <img src="https://plus.unsplash.com/premium_photo-1661962827359-b165dec0850f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTA0fHxCdXNpbmVzcyUyMFN1cHBvcnQlMjBTZXJ2aWNlcyUyQyUyME1hcmtldGluZyUyQyUyMEJyYW5kJTIwY29uc3VsdGluZ3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="Contact Image">
+            <div class="vertical-bars">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 U & F IDEAS LLC — Empowering Businesses to Think Forward.
+    </footer>
+
+</body>
+</html>
